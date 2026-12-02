@@ -4,6 +4,8 @@
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
+![Tool-Calling Agent](docs/cover.jpg)
+
 A small, readable AI agent with no framework. An LLM plans, calls tools (a safe calculator,
 read-only SQL over a sales database and today's date), reads the results and answers.
 Every step is traced. It runs on a free local model through [Ollama](https://ollama.com)'s
