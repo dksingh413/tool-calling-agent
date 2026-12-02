@@ -1,0 +1,32 @@
+[project]
+name = "tool-calling-agent"
+version = "0.1.0"
+description = "A small, readable AI agent that plans with an LLM and calls tools (calculator, read-only SQL, date) with a full step trace."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Dharmendra Kumar Singh" }]
+requires-python = ">=3.10"
+dependencies = ["httpx>=0.27"]
+
+[project.scripts]
+toolagent = "toolagent.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8.0", "ruff>=0.5"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/toolagent"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
